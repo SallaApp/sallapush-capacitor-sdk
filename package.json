@@ -63,7 +63,7 @@
     "@capacitor/android": "8.5.3",
     "@capacitor/cli": "8.5.3",
     "@capacitor/core": "8.5.3",
-    "@capacitor/ios": "8.5.3",
+    "@capacitor/ios": "8.7.2",
     "@eslint/js": "^9.39.5",
     "@jest/globals": "^29.7.0",
     "@types/node": "^24.19.2",
