@@ -1,0 +1,38 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    ignore:
+      - dependency-name: "SallaApp/*"
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
+    versioning-strategy: increase-if-necessary
+    groups:
+      salla-packages:
+        patterns:
+          - "@salla.sa/*"
+      jest:
+        patterns:
+          - "jest"
+          - "@jest/*"
+      babel:
+        patterns:
+          - "@babel/*"
+      dev-deps:
+        dependency-type: "development"
+  - package-ecosystem: "swift"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
