@@ -1367,12 +1367,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:8.5.3":
-  version: 8.5.3
-  resolution: "@capacitor/core@npm:8.5.3"
+"@capacitor/core@npm:8.7.2":
+  version: 8.7.2
+  resolution: "@capacitor/core@npm:8.7.2"
   dependencies:
     tslib: "npm:^2.1.0"
-  checksum: 10c0/d6ea860b1ab19c2121e06d673f35a55b8e04732881eff7657baa762ef8fa263db04246ed0a80c0ede6c8d22e4075561db785837435fe1677820d25dc377e09b3
+  checksum: 10c0/a8ce6e3d290ddf2faaf38982883309bc139d0540b5ba401541be2f2ab62b0aaef24130d841985d1314a02cf5c325cab87e2a132bb2410f50335830ad0252c934
   languageName: node
   linkType: hard
 
@@ -2328,7 +2328,7 @@ __metadata:
   dependencies:
     "@capacitor/android": "npm:8.5.3"
     "@capacitor/cli": "npm:8.5.3"
-    "@capacitor/core": "npm:8.5.3"
+    "@capacitor/core": "npm:8.7.2"
     "@capacitor/ios": "npm:8.5.3"
     "@salla.sa/sallapush-capacitor": "workspace:*"
     typescript: "npm:^6.0.3"
@@ -2345,7 +2345,7 @@ __metadata:
     "@babel/preset-typescript": "npm:^7.29.7"
     "@capacitor/android": "npm:8.5.3"
     "@capacitor/cli": "npm:8.5.3"
-    "@capacitor/core": "npm:8.5.3"
+    "@capacitor/core": "npm:8.7.2"
     "@capacitor/ios": "npm:8.5.3"
     "@eslint/js": "npm:^9.39.5"
     "@jest/globals": "npm:^29.7.0"
